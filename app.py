@@ -10,7 +10,6 @@ def home():
         return render_template("index.html")
     else:
         start = request.form["start"]
-        return start
         generated_txt = generate(start)
         return render_template("index.html", txt=generated_txt)
 
